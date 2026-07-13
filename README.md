@@ -24,7 +24,7 @@ DocuChat is a FREE AI-powered PDF chatbot that allows users to upload a **PDF** 
 1. User uploads a PDF
 2. Text is extracted using PyPDF2
 3. Text is split into smaller chunks
-4 .Chunks are converted into embeddings
+4. Chunks are converted into embeddings
 5. Stored in FAISS vector database
 6. User asks a question
 7. Relevant chunks are retrieved
@@ -43,6 +43,12 @@ DocuChat is a FREE AI-powered PDF chatbot that allows users to upload a **PDF** 
 
 
 ## ⚙️ Installation
+
+Clone the repository
+```bash
+https://github.com/samyaktiwari16/DocuChat.git
+```
+
 ```bash
 pip install -r requirements.txt
 ```
@@ -59,6 +65,10 @@ Run main file
 ```bash
 streamlit run main.py
 ```
+
+## 📽️ Demo Video 
+
+[![Watch Video](https://img.youtube.com/vi/9GZ84kLUG6o/hqdefault.jpg)](https://www.youtube.com/watch?v=9GZ84kLUG6o)
 
 ## 💡 Future Improvements
 - Chat history (like ChatGPT)
