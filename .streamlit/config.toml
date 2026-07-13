@@ -1,0 +1,6 @@
+[theme]
+primaryColor="#FF4B4B"
+backgroundColor="hsl(240, 65%, 5%)"
+secondaryBackgroundColor="#797a7f"
+textColor="hsl(0, 0%, 100%)"
+font="bold"
